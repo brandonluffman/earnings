@@ -1,0 +1,31 @@
+Objective: Determine 1 Day returns of Apple Stock post earnings call
+
+Data Needed:
+
+Earnings Call Transcript
+Earnings Call Audio
+Earnings Call Date
+Quarter and Year
+Open Close Price ( month before, week before ,same day, week after, month after )
+
+
+
+
+
+#### Future Data
+
+EPS Actual vs Expected & Surprise
+
+
+Revenue Actual vs Expected & Surprise
+Forward Guidance
+Management Tone/Sentiment
+Margins
+Cash Flow
+Q&A Segment
+Sector Commentary
+Federred Revenue/Backlog
+SG&A/R&D Changes
+Capital Returns (Buybacks/Dividends)
+Balance Sheet Strength
+
